@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-panel: #0d1c17;
+  --color-bg-deep: #132720;
+  --color-paper: #ede6d6;
+  --color-paper-dim: #d9d0bc;
+  --color-amber: #c98a3b;
+  --color-amber-soft: #e7b76b;
+  --color-ink: #1b1f1b;
+  --color-ink-soft: #52564f;
+  --color-danger: #a8422f;
+  --color-danger-bg: #f3e6df;
+
+  --font-display: "Fraunces", serif;
+  --font-sans: "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+}
+
+@keyframes fillRise {
+  from { transform: scaleY(0); }
+  to { transform: scaleY(1); }
+}
